@@ -88,6 +88,22 @@ currently_learning: [Rust, AI-driven dev workflows, developer tooling]
 
 ---
 
+## Competitive programming
+
+<div align="center">
+
+<img height="170" src="https://codeforces-readme-stats.vercel.app/api/card?username=julix.cpp&theme=tokyonight&hide_border=true" alt="codeforces stats"/>
+
+</div>
+
+---
+
+## Beyond code
+
+Outside of terminals, I'm probably solving a puzzle of some kind — chess, logic grids, a good mystery novel, or a really stubborn bug at 2 AM.
+
+---
+
 <div align="center">
   <sub>Thanks for stopping by — feel free to reach out on <a href="https://linkedin.com/in/julixc">LinkedIn</a>.</sub>
 </div>
